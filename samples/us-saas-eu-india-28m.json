@@ -1,0 +1,354 @@
+{
+  "id": "us_saas_eu_india",
+  "name": "US SaaS Parent + EU & India Subsidiaries (R&D Cost-Plus)",
+  "shortLabel": "US SaaS + EU/India ($28.5M)",
+  "description": "$28.5M US SaaS parent with Ireland EU sales hub & India captive R&D center. 8 R&D comparables (Q1 6.20% / Median 8.50% / Q3 11.40%); tested party at 4.50% triggers an exact $120,000 IRS §482 median true-up + $640K HQ pool with $90K shareholder cost carved out.",
+  "pliType": "NCP",
+  "comparables": [
+    {
+      "id": "c1",
+      "name": "Kalyx Software Engineering Ltd",
+      "country": "IN",
+      "sicCode": "7371",
+      "activity": "Contract Software R&D",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 12564000,
+          "cogs": 8640000,
+          "opex": 3360000
+        },
+        {
+          "year": 2024,
+          "revenue": 12612000,
+          "cogs": 8640000,
+          "opex": 3360000
+        },
+        {
+          "year": 2025,
+          "revenue": 12660000,
+          "cogs": 8640000,
+          "opex": 3360000
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "Vektor Cloud Systems Pvt Ltd",
+      "country": "IN",
+      "sicCode": "7371",
+      "activity": "QA & DevOps Engineering",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 15810000,
+          "cogs": 10800000,
+          "opex": 4200000
+        },
+        {
+          "year": 2024,
+          "revenue": 15870000,
+          "cogs": 10800000,
+          "opex": 4200000
+        },
+        {
+          "year": 2025,
+          "revenue": 15930000,
+          "cogs": 10800000,
+          "opex": 4200000
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "name": "NordicCode Solutions AB",
+      "country": "SE",
+      "sicCode": "7372",
+      "activity": "Captive SaaS Engineering",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 19116000,
+          "cogs": 12960000,
+          "opex": 5040000
+        },
+        {
+          "year": 2024,
+          "revenue": 19188000,
+          "cogs": 12960000,
+          "opex": 5040000
+        },
+        {
+          "year": 2025,
+          "revenue": 19260000,
+          "cogs": 12960000,
+          "opex": 5040000
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "name": "Solstice Tech Services Inc",
+      "country": "US",
+      "sicCode": "7371",
+      "activity": "Custom Application Dev",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 23716000,
+          "cogs": 15840000,
+          "opex": 6160000
+        },
+        {
+          "year": 2024,
+          "revenue": 23804000,
+          "cogs": 15840000,
+          "opex": 6160000
+        },
+        {
+          "year": 2025,
+          "revenue": 23892000,
+          "cogs": 15840000,
+          "opex": 6160000
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "name": "Deccan Digital Labs Ltd",
+      "country": "IN",
+      "sicCode": "7371",
+      "activity": "Enterprise Software R&D",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 15176000,
+          "cogs": 10080000,
+          "opex": 3920000
+        },
+        {
+          "year": 2024,
+          "revenue": 15232000,
+          "cogs": 10080000,
+          "opex": 3920000
+        },
+        {
+          "year": 2025,
+          "revenue": 15288000,
+          "cogs": 10080000,
+          "opex": 3920000
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "name": "RheinSoft Engineering GmbH",
+      "country": "DE",
+      "sicCode": "7371",
+      "activity": "B2B Cloud Development",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 20995000,
+          "cogs": 13680000,
+          "opex": 5320000
+        },
+        {
+          "year": 2024,
+          "revenue": 21071000,
+          "cogs": 13680000,
+          "opex": 5320000
+        },
+        {
+          "year": 2025,
+          "revenue": 21147000,
+          "cogs": 13680000,
+          "opex": 5320000
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "name": "Celtic DevOps Partners Ltd",
+      "country": "IE",
+      "sicCode": "7371",
+      "activity": "Platform R&D Services",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 17840000,
+          "cogs": 11520000,
+          "opex": 4480000
+        },
+        {
+          "year": 2024,
+          "revenue": 17904000,
+          "cogs": 11520000,
+          "opex": 4480000
+        },
+        {
+          "year": 2025,
+          "revenue": 17968000,
+          "cogs": 11520000,
+          "opex": 4480000
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "name": "Apex Core Systems Corp",
+      "country": "CA",
+      "sicCode": "7371",
+      "activity": "AI & Infrastructure R&D",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 22620000,
+          "cogs": 14400000,
+          "opex": 5600000
+        },
+        {
+          "year": 2024,
+          "revenue": 22700000,
+          "cogs": 14400000,
+          "opex": 5600000
+        },
+        {
+          "year": 2025,
+          "revenue": 22780000,
+          "cogs": 14400000,
+          "opex": 5600000
+        }
+      ]
+    }
+  ],
+  "testedParty": {
+    "entityName": "CloudScale India R&D Pvt Ltd",
+    "country": "IN",
+    "counterpartyName": "CloudScale Holdings Inc (US Parent)",
+    "counterpartyCountry": "US",
+    "transactionType": "Contract Software R&D & Engineering Services (Cost-Plus)",
+    "fiscalYear": 2025,
+    "revenue": 3135000,
+    "cogs": 2100000,
+    "opex": 900000,
+    "usGrossReceipts": 28500000,
+    "usCorporateTaxRatePct": 21,
+    "contemporaneousDocsInPlace": false,
+    "isBaselineWholesaleDistributor": false,
+    "dealsInCommoditiesOrDigital": true
+  },
+  "costPool": [
+    {
+      "id": "cp1",
+      "department": "Board & Investor Relations",
+      "description": "Parent board governance, VC fundraising & SEC/parent statutory audit (Stewardship)",
+      "category": "SHAREHOLDER",
+      "amountUsd": 90000,
+      "isLvaigsEligible": false,
+      "isScmEligible": false
+    },
+    {
+      "id": "cp2",
+      "department": "Cloud Security & IT Ops",
+      "description": "Group SSO, SOC 2 security monitoring, laptop MDM & SaaS license administration",
+      "category": "INDIRECT_POOL",
+      "amountUsd": 210000,
+      "isLvaigsEligible": true,
+      "isScmEligible": true
+    },
+    {
+      "id": "cp3",
+      "department": "Global Finance & Payroll",
+      "description": "Shared AP/AR processing, global payroll administration & ERP accounting ops",
+      "category": "INDIRECT_POOL",
+      "amountUsd": 165000,
+      "isLvaigsEligible": true,
+      "isScmEligible": true
+    },
+    {
+      "id": "cp4",
+      "department": "People Ops & Recruiting",
+      "description": "Global HRIS, benefits administration & technical recruiting coordination",
+      "category": "INDIRECT_POOL",
+      "amountUsd": 115000,
+      "isLvaigsEligible": true,
+      "isScmEligible": true
+    },
+    {
+      "id": "cp5",
+      "department": "EU GDPR & Local Counsel",
+      "description": "Dedicated EU commercial contract review & Dublin office compliance support",
+      "category": "DIRECT",
+      "amountUsd": 60000,
+      "directEntityId": "ent-ie",
+      "isLvaigsEligible": true,
+      "isScmEligible": true
+    }
+  ],
+  "entities": [
+    {
+      "id": "ent-us",
+      "name": "CloudScale Holdings Inc",
+      "countryCode": "US",
+      "isParent": true,
+      "headcount": 45,
+      "revenueUsd": 19200000,
+      "assetsUsd": 14500000,
+      "intercompanyVolumeUsd": 4100000
+    },
+    {
+      "id": "ent-ie",
+      "name": "CloudScale Europe Ltd",
+      "countryCode": "IE",
+      "isParent": false,
+      "headcount": 25,
+      "revenueUsd": 6165000,
+      "assetsUsd": 3200000,
+      "intercompanyVolumeUsd": 1850000
+    },
+    {
+      "id": "ent-in",
+      "name": "CloudScale India R&D Pvt Ltd",
+      "countryCode": "IN",
+      "isParent": false,
+      "headcount": 30,
+      "revenueUsd": 3135000,
+      "assetsUsd": 1400000,
+      "intercompanyVolumeUsd": 3135000
+    }
+  ],
+  "mgmtConfig": {
+    "markupRegime": "LVAIGS_5",
+    "customMarkupPct": 5,
+    "allocationKey": "HEADCOUNT",
+    "includeParentInAllocation": true,
+    "erpSystem": "NETSUITE",
+    "periodLabel": "FY 2025"
+  },
+  "compliance": {
+    "groupName": "CloudScale Holdings Group",
+    "ultimateParentCountry": "US",
+    "consolidatedRevenueUsd": 28500000,
+    "eurUsdFxRate": 1.08,
+    "hasForeignOwned25PctUsCorp": false,
+    "form5472Count": 0,
+    "hasUsOwnedForeignCfc": true,
+    "form5471Count": 2,
+    "activeJurisdictions": [
+      "US",
+      "IE",
+      "IN",
+      "DE",
+      "GB"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "oecd-irc482-transfer-pricing-iqr-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for IRC 482 & OECD Transfer Pricing: exact Treas. Reg. 1.482-1(e)(2)(iii)(C) Interquartile Range (IQR) quartiles across NCP, OM, Berry Ratio & RPM PLIs, automatic Median True-Up, IRC 6662(e) 20% / 6662(h) 40% penalty detector, OECD Pillar One Amount B scoping, Chapter VII / IRS SCM management fee pool allocator with balanced $0.00 eliminating JEs, and 22-jurisdiction CbCR / Form 5472 / Form 5471 threshold matrix.",
+  "type": "module",
+  "main": "src/engine.mjs",
+  "exports": {
+    ".": "./src/engine.mjs"
+  },
+  "bin": {
+    "transferprice": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "transfer-pricing",
+    "oecd",
+    "irc-482",
+    "tax",
+    "international-tax",
+    "interquartile-range",
+    "accounting",
+    "cli",
+    "local-first",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://transferprice.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/oecd-irc482-transfer-pricing-iqr-cli.git"
+  }
+}

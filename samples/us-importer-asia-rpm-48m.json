@@ -1,0 +1,307 @@
+{
+  "id": "us_importer_asia_mfg",
+  "name": "US Importer + China/Vietnam Factory (Resale-Minus / RPM)",
+  "shortLabel": "US Importer + Asia Mfg (RPM)",
+  "description": "$48M US wholesale distributor sourcing finished hardware from related China/Vietnam factories. Benchmarked using Resale Price Gross Margin (RPM) with OECD Pillar One Amount B baseline wholesale distributor indicator.",
+  "pliType": "RPM",
+  "comparables": [
+    {
+      "id": "r1",
+      "name": "Midwest Industrial Supply Co",
+      "country": "US",
+      "sicCode": "5084",
+      "activity": "Wholesale Hardware Dist.",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 42000000,
+          "cogs": 33180000,
+          "opex": 6804000
+        },
+        {
+          "year": 2024,
+          "revenue": 42000000,
+          "cogs": 32970000,
+          "opex": 6804000
+        },
+        {
+          "year": 2025,
+          "revenue": 42000000,
+          "cogs": 32760000,
+          "opex": 6804000
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "Pacific Rim Components Inc",
+      "country": "US",
+      "sicCode": "5065",
+      "activity": "Electronic Hardware Dist.",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 55000000,
+          "cogs": 42075000,
+          "opex": 9900000
+        },
+        {
+          "year": 2024,
+          "revenue": 55000000,
+          "cogs": 41800000,
+          "opex": 9900000
+        },
+        {
+          "year": 2025,
+          "revenue": 55000000,
+          "cogs": 41525000,
+          "opex": 9900000
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "name": "Heartland Equipment Dist LLC",
+      "country": "US",
+      "sicCode": "5084",
+      "activity": "Industrial Wholesale",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 38000000,
+          "cogs": 28386000,
+          "opex": 7410000
+        },
+        {
+          "year": 2024,
+          "revenue": 38000000,
+          "cogs": 28196000,
+          "opex": 7410000
+        },
+        {
+          "year": 2025,
+          "revenue": 38000000,
+          "cogs": 28006000,
+          "opex": 7410000
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "name": "Summit Hardware Logistics Inc",
+      "country": "US",
+      "sicCode": "5072",
+      "activity": "Wholesale Distribution",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 60000000,
+          "cogs": 43500000,
+          "opex": 13080000
+        },
+        {
+          "year": 2024,
+          "revenue": 60000000,
+          "cogs": 43200000,
+          "opex": 13080000
+        },
+        {
+          "year": 2025,
+          "revenue": 60000000,
+          "cogs": 42900000,
+          "opex": 13080000
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "name": "TriState Commercial Supply",
+      "country": "US",
+      "sicCode": "5084",
+      "activity": "B2B Tangible Goods Dist.",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 48000000,
+          "cogs": 33744000,
+          "opex": 11232000
+        },
+        {
+          "year": 2024,
+          "revenue": 48000000,
+          "cogs": 33504000,
+          "opex": 11232000
+        },
+        {
+          "year": 2025,
+          "revenue": 48000000,
+          "cogs": 33264000,
+          "opex": 11232000
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "name": "Atlantic Trade Distributors",
+      "country": "US",
+      "sicCode": "5065",
+      "activity": "Wholesale Electronics",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 51000000,
+          "cogs": 34731000,
+          "opex": 12801000
+        },
+        {
+          "year": 2024,
+          "revenue": 51000000,
+          "cogs": 34476000,
+          "opex": 12801000
+        },
+        {
+          "year": 2025,
+          "revenue": 51000000,
+          "cogs": 34221000,
+          "opex": 12801000
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "name": "Cascade Wholesale Group",
+      "country": "CA",
+      "sicCode": "5084",
+      "activity": "Hardware Wholesale",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 44000000,
+          "cogs": 28820000,
+          "opex": 11880000
+        },
+        {
+          "year": 2024,
+          "revenue": 44000000,
+          "cogs": 28600000,
+          "opex": 11880000
+        },
+        {
+          "year": 2025,
+          "revenue": 44000000,
+          "cogs": 28380000,
+          "opex": 11880000
+        }
+      ]
+    }
+  ],
+  "testedParty": {
+    "entityName": "PacificBridge US Distribution Corp",
+    "country": "US",
+    "counterpartyName": "PacificBridge Vietnam & Shenzhen Mfg Ltd",
+    "counterpartyCountry": "CN",
+    "transactionType": "Inbound Wholesale Import of Finished Hardware (Resale Price Method)",
+    "fiscalYear": 2025,
+    "revenue": 36000000,
+    "cogs": 29160000,
+    "opex": 6120000,
+    "usGrossReceipts": 36000000,
+    "usCorporateTaxRatePct": 21,
+    "contemporaneousDocsInPlace": false,
+    "isBaselineWholesaleDistributor": true,
+    "dealsInCommoditiesOrDigital": false
+  },
+  "costPool": [
+    {
+      "id": "m1",
+      "department": "Parent Holding Stewardship",
+      "description": "Group shareholder restructuring, dividend policy & parent audit",
+      "category": "SHAREHOLDER",
+      "amountUsd": 120000,
+      "isLvaigsEligible": false,
+      "isScmEligible": false
+    },
+    {
+      "id": "m2",
+      "department": "Supply Chain & Customs ERP",
+      "description": "Shared NetSuite WMS, EDI portal & global freight tracking administration",
+      "category": "INDIRECT_POOL",
+      "amountUsd": 280000,
+      "isLvaigsEligible": true,
+      "isScmEligible": true
+    },
+    {
+      "id": "m3",
+      "department": "Quality Assurance & Compliance",
+      "description": "Factory UL/CE testing & supplier audit management",
+      "category": "DIRECT",
+      "amountUsd": 150000,
+      "directEntityId": "ent-cn",
+      "isLvaigsEligible": false,
+      "isScmEligible": false
+    }
+  ],
+  "entities": [
+    {
+      "id": "ent-us-imp",
+      "name": "PacificBridge US Distribution Corp",
+      "countryCode": "US",
+      "isParent": true,
+      "headcount": 35,
+      "revenueUsd": 36000000,
+      "assetsUsd": 18000000,
+      "intercompanyVolumeUsd": 29160000
+    },
+    {
+      "id": "ent-cn",
+      "name": "PacificBridge Shenzhen Mfg Ltd",
+      "countryCode": "CN",
+      "isParent": false,
+      "headcount": 140,
+      "revenueUsd": 22000000,
+      "assetsUsd": 11000000,
+      "intercompanyVolumeUsd": 22000000
+    },
+    {
+      "id": "ent-sg",
+      "name": "PacificBridge Singapore Sourcing Pte",
+      "countryCode": "SG",
+      "isParent": false,
+      "headcount": 15,
+      "revenueUsd": 12000000,
+      "assetsUsd": 4500000,
+      "intercompanyVolumeUsd": 11500000
+    }
+  ],
+  "mgmtConfig": {
+    "markupRegime": "CUSTOM",
+    "customMarkupPct": 7.5,
+    "allocationKey": "REVENUE",
+    "includeParentInAllocation": true,
+    "erpSystem": "NETSUITE",
+    "periodLabel": "FY 2025"
+  },
+  "compliance": {
+    "groupName": "PacificBridge Hardware Group",
+    "ultimateParentCountry": "CN",
+    "consolidatedRevenueUsd": 48000000,
+    "eurUsdFxRate": 1.08,
+    "hasForeignOwned25PctUsCorp": true,
+    "form5472Count": 2,
+    "hasUsOwnedForeignCfc": false,
+    "form5471Count": 0,
+    "activeJurisdictions": [
+      "US",
+      "CN",
+      "SG",
+      "MX"
+    ]
+  }
+}

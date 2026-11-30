@@ -1,0 +1,366 @@
+{
+  "id": "cbcr_fx_cliff_830m",
+  "name": "US-Parented MNE ($830M @ 1.08 EUR/USD — €750M CbCR FX Secondary-Filing Cliff)",
+  "shortLabel": "OECD 5% LVAIGS Safe Harbor",
+  "description": "Synthetic $830M USD multinational sitting below IRS Form 8975 $850M threshold yet exceeding OECD €750M (€768.5M at 1.08 EUR/USD), exposing EU subsidiaries to local secondary CbCR filing.",
+  "pliType": "NCP",
+  "comparables": [
+    {
+      "id": "l1",
+      "name": "EuroBackOffice Services BV",
+      "country": "NL",
+      "sicCode": "8741",
+      "activity": "Shared Admin Services",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 14420000,
+          "cogs": 10080000,
+          "opex": 3920000
+        },
+        {
+          "year": 2024,
+          "revenue": 14476000,
+          "cogs": 10080000,
+          "opex": 3920000
+        },
+        {
+          "year": 2025,
+          "revenue": 14532000,
+          "cogs": 10080000,
+          "opex": 3920000
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "name": "Thames Corporate Ops Ltd",
+      "country": "GB",
+      "sicCode": "8741",
+      "activity": "Finance & HR BPO",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 16592000,
+          "cogs": 11520000,
+          "opex": 4480000
+        },
+        {
+          "year": 2024,
+          "revenue": 16656000,
+          "cogs": 11520000,
+          "opex": 4480000
+        },
+        {
+          "year": 2025,
+          "revenue": 16720000,
+          "cogs": 11520000,
+          "opex": 4480000
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "name": "Mittelstand Admin GmbH",
+      "country": "DE",
+      "sicCode": "8741",
+      "activity": "IT Helpdesk & Payroll",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 19817000,
+          "cogs": 13680000,
+          "opex": 5320000
+        },
+        {
+          "year": 2024,
+          "revenue": 19893000,
+          "cogs": 13680000,
+          "opex": 5320000
+        },
+        {
+          "year": 2025,
+          "revenue": 19969000,
+          "cogs": 13680000,
+          "opex": 5320000
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "name": "Maple Leaf Shared Ops Inc",
+      "country": "CA",
+      "sicCode": "8741",
+      "activity": "Accounting BPO",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 15720000,
+          "cogs": 10800000,
+          "opex": 4200000
+        },
+        {
+          "year": 2024,
+          "revenue": 15780000,
+          "cogs": 10800000,
+          "opex": 4200000
+        },
+        {
+          "year": 2025,
+          "revenue": 15840000,
+          "cogs": 10800000,
+          "opex": 4200000
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "name": "Lion City Corporate Svcs Pte",
+      "country": "SG",
+      "sicCode": "8741",
+      "activity": "Regional Back-Office",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 12648000,
+          "cogs": 8640000,
+          "opex": 3360000
+        },
+        {
+          "year": 2024,
+          "revenue": 12696000,
+          "cogs": 8640000,
+          "opex": 3360000
+        },
+        {
+          "year": 2025,
+          "revenue": 12744000,
+          "cogs": 8640000,
+          "opex": 3360000
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "name": "Benelux Support Hub SA",
+      "country": "BE",
+      "sicCode": "8741",
+      "activity": "HR & IT Shared Services",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 18020000,
+          "cogs": 12240000,
+          "opex": 4760000
+        },
+        {
+          "year": 2024,
+          "revenue": 18088000,
+          "cogs": 12240000,
+          "opex": 4760000
+        },
+        {
+          "year": 2025,
+          "revenue": 18156000,
+          "cogs": 12240000,
+          "opex": 4760000
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "name": "Nordic Shared Services AB",
+      "country": "SE",
+      "sicCode": "8741",
+      "activity": "Admin Support Hub",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 13871000,
+          "cogs": 9360000,
+          "opex": 3640000
+        },
+        {
+          "year": 2024,
+          "revenue": 13923000,
+          "cogs": 9360000,
+          "opex": 3640000
+        },
+        {
+          "year": 2025,
+          "revenue": 13975000,
+          "cogs": 9360000,
+          "opex": 3640000
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "name": "Alpine Ops Support AG",
+      "country": "CH",
+      "sicCode": "8741",
+      "activity": "Corporate Support Services",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 22596000,
+          "cogs": 15120000,
+          "opex": 5880000
+        },
+        {
+          "year": 2024,
+          "revenue": 22680000,
+          "cogs": 15120000,
+          "opex": 5880000
+        },
+        {
+          "year": 2025,
+          "revenue": 22764000,
+          "cogs": 15120000,
+          "opex": 5880000
+        }
+      ]
+    }
+  ],
+  "testedParty": {
+    "entityName": "Meridian Global Shared Services LLC",
+    "country": "US",
+    "counterpartyName": "Meridian UK / DE / SG / CA Subsidiaries",
+    "counterpartyCountry": "GB",
+    "transactionType": "Low-Value-Adding Intra-Group Back-Office Services (OECD 5% Safe Harbor)",
+    "fiscalYear": 2025,
+    "revenue": 1890000,
+    "cogs": 1250000,
+    "opex": 550000,
+    "usGrossReceipts": 62000000,
+    "usCorporateTaxRatePct": 21,
+    "contemporaneousDocsInPlace": true,
+    "isBaselineWholesaleDistributor": false,
+    "dealsInCommoditiesOrDigital": true
+  },
+  "costPool": [
+    {
+      "id": "s1",
+      "department": "Shareholder Governance",
+      "description": "Parent M&A legal, holding company board fees & consolidated statutory audit",
+      "category": "SHAREHOLDER",
+      "amountUsd": 240000,
+      "isLvaigsEligible": false,
+      "isScmEligible": false
+    },
+    {
+      "id": "s2",
+      "department": "Global IT Helpdesk & SaaS",
+      "description": "Routine desktop support, M365/Google Workspace admin & ticketing",
+      "category": "INDIRECT_POOL",
+      "amountUsd": 680000,
+      "isLvaigsEligible": true,
+      "isScmEligible": true
+    },
+    {
+      "id": "s3",
+      "department": "Shared Accounts Payable & Payroll",
+      "description": "Routine invoice processing, expense audit & payroll disbursement",
+      "category": "INDIRECT_POOL",
+      "amountUsd": 620000,
+      "isLvaigsEligible": true,
+      "isScmEligible": true
+    },
+    {
+      "id": "s4",
+      "department": "HR Operations & Compliance",
+      "description": "Employee onboarding, HRIS admin & routine handbook compliance",
+      "category": "INDIRECT_POOL",
+      "amountUsd": 500000,
+      "isLvaigsEligible": true,
+      "isScmEligible": true
+    }
+  ],
+  "entities": [
+    {
+      "id": "ent-m-us",
+      "name": "Meridian US Parent Inc",
+      "countryCode": "US",
+      "isParent": true,
+      "headcount": 80,
+      "revenueUsd": 28000000,
+      "assetsUsd": 24000000,
+      "intercompanyVolumeUsd": 1890000
+    },
+    {
+      "id": "ent-m-gb",
+      "name": "Meridian UK Ltd",
+      "countryCode": "GB",
+      "isParent": false,
+      "headcount": 45,
+      "revenueUsd": 14000000,
+      "assetsUsd": 9500000,
+      "intercompanyVolumeUsd": 620000
+    },
+    {
+      "id": "ent-m-de",
+      "name": "Meridian Deutschland GmbH",
+      "countryCode": "DE",
+      "isParent": false,
+      "headcount": 35,
+      "revenueUsd": 10000000,
+      "assetsUsd": 7000000,
+      "intercompanyVolumeUsd": 490000
+    },
+    {
+      "id": "ent-m-sg",
+      "name": "Meridian APAC Pte Ltd",
+      "countryCode": "SG",
+      "isParent": false,
+      "headcount": 20,
+      "revenueUsd": 6000000,
+      "assetsUsd": 4000000,
+      "intercompanyVolumeUsd": 380000
+    },
+    {
+      "id": "ent-m-ca",
+      "name": "Meridian Canada Corp",
+      "countryCode": "CA",
+      "isParent": false,
+      "headcount": 20,
+      "revenueUsd": 4000000,
+      "assetsUsd": 3500000,
+      "intercompanyVolumeUsd": 310000
+    }
+  ],
+  "mgmtConfig": {
+    "markupRegime": "LVAIGS_5",
+    "customMarkupPct": 5,
+    "allocationKey": "HEADCOUNT",
+    "includeParentInAllocation": true,
+    "erpSystem": "SAP",
+    "periodLabel": "FY 2025"
+  },
+  "compliance": {
+    "groupName": "Meridian Global Group (FX Cliff Test)",
+    "ultimateParentCountry": "US",
+    "consolidatedRevenueUsd": 830000000,
+    "eurUsdFxRate": 1.08,
+    "hasForeignOwned25PctUsCorp": false,
+    "form5472Count": 0,
+    "hasUsOwnedForeignCfc": true,
+    "form5471Count": 5,
+    "activeJurisdictions": [
+      "US",
+      "GB",
+      "DE",
+      "FR",
+      "NL",
+      "IE",
+      "ES"
+    ]
+  }
+}

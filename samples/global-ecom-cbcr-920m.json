@@ -1,0 +1,370 @@
+{
+  "id": "global_ecom_cbcr_750m",
+  "name": "Global E-Commerce Multi-Entity (>€750M CbCR Check)",
+  "shortLabel": "Global E-Com (>€750M CbCR)",
+  "description": "$920M (€851.9M) multinational triggering IRS Form 8975 & OECD Action 13 €750M CbCR, Master File & Local Files across 10 jurisdictions, plus an Operating Margin (OM) shortfall crossing IRC §6662(e) 20% penalty thresholds.",
+  "pliType": "OM",
+  "comparables": [
+    {
+      "id": "e1",
+      "name": "OmniCart Retail Logistics Inc",
+      "country": "US",
+      "sicCode": "5961",
+      "activity": "E-Com Distribution",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 180000000,
+          "cogs": 128700000,
+          "opex": 47160000
+        },
+        {
+          "year": 2024,
+          "revenue": 180000000,
+          "cogs": 127800000,
+          "opex": 47160000
+        },
+        {
+          "year": 2025,
+          "revenue": 180000000,
+          "cogs": 126900000,
+          "opex": 47160000
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "name": "EuroFulfill Commerce BV",
+      "country": "NL",
+      "sicCode": "5961",
+      "activity": "Regional E-Com Hub",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 210000000,
+          "cogs": 145950000,
+          "opex": 57960000
+        },
+        {
+          "year": 2024,
+          "revenue": 210000000,
+          "cogs": 144900000,
+          "opex": 57960000
+        },
+        {
+          "year": 2025,
+          "revenue": 210000000,
+          "cogs": 143850000,
+          "opex": 57960000
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "DirectShip UK Retail Plc",
+      "country": "GB",
+      "sicCode": "5961",
+      "activity": "Online Retail Dist.",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 195000000,
+          "cogs": 132600000,
+          "opex": 55380000
+        },
+        {
+          "year": 2024,
+          "revenue": 195000000,
+          "cogs": 131625000,
+          "opex": 55380000
+        },
+        {
+          "year": 2025,
+          "revenue": 195000000,
+          "cogs": 130650000,
+          "opex": 55380000
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "name": "Hanseatic Digital Retail GmbH",
+      "country": "DE",
+      "sicCode": "5961",
+      "activity": "D2C Commerce Ops",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 220000000,
+          "cogs": 148500000,
+          "opex": 61820000
+        },
+        {
+          "year": 2024,
+          "revenue": 220000000,
+          "cogs": 147400000,
+          "opex": 61820000
+        },
+        {
+          "year": 2025,
+          "revenue": 220000000,
+          "cogs": 146300000,
+          "opex": 61820000
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "MapleDirect Fulfillment Corp",
+      "country": "CA",
+      "sicCode": "5961",
+      "activity": "E-Com Distribution",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 165000000,
+          "cogs": 109725000,
+          "opex": 47025000
+        },
+        {
+          "year": 2024,
+          "revenue": 165000000,
+          "cogs": 108900000,
+          "opex": 47025000
+        },
+        {
+          "year": 2025,
+          "revenue": 165000000,
+          "cogs": 108075000,
+          "opex": 47025000
+        }
+      ]
+    },
+    {
+      "id": "e6",
+      "name": "PacificDirect Retail KK",
+      "country": "JP",
+      "sicCode": "5961",
+      "activity": "Online Consumer Dist.",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 240000000,
+          "cogs": 156000000,
+          "opex": 70320000
+        },
+        {
+          "year": 2024,
+          "revenue": 240000000,
+          "cogs": 154800000,
+          "opex": 70320000
+        },
+        {
+          "year": 2025,
+          "revenue": 240000000,
+          "cogs": 153600000,
+          "opex": 70320000
+        }
+      ]
+    },
+    {
+      "id": "e7",
+      "name": "SouthernCross E-Com Pty Ltd",
+      "country": "AU",
+      "sicCode": "5961",
+      "activity": "D2C Wholesale & Retail",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 170000000,
+          "cogs": 109650000,
+          "opex": 49300000
+        },
+        {
+          "year": 2024,
+          "revenue": 170000000,
+          "cogs": 108800000,
+          "opex": 49300000
+        },
+        {
+          "year": 2025,
+          "revenue": 170000000,
+          "cogs": 107950000,
+          "opex": 49300000
+        }
+      ]
+    },
+    {
+      "id": "e8",
+      "name": "Iberia Online Logistics SA",
+      "country": "ES",
+      "sicCode": "5961",
+      "activity": "Digital Commerce Dist.",
+      "included": true,
+      "years": [
+        {
+          "year": 2023,
+          "revenue": 155000000,
+          "cogs": 97650000,
+          "opex": 46035000
+        },
+        {
+          "year": 2024,
+          "revenue": 155000000,
+          "cogs": 96875000,
+          "opex": 46035000
+        },
+        {
+          "year": 2025,
+          "revenue": 155000000,
+          "cogs": 96100000,
+          "opex": 46035000
+        }
+      ]
+    }
+  ],
+  "testedParty": {
+    "entityName": "AetherCart Europe BV (Limited Risk Distributor)",
+    "country": "NL",
+    "counterpartyName": "AetherCart Global IP Holdings Inc (US Parent)",
+    "counterpartyCountry": "US",
+    "transactionType": "Limited Risk Distribution & Branded E-Commerce Fulfillment (TNMM OM)",
+    "fiscalYear": 2025,
+    "revenue": 240000000,
+    "cogs": 175200000,
+    "opex": 61440000,
+    "usGrossReceipts": 420000000,
+    "usCorporateTaxRatePct": 21,
+    "contemporaneousDocsInPlace": false,
+    "isBaselineWholesaleDistributor": false,
+    "dealsInCommoditiesOrDigital": true
+  },
+  "costPool": [
+    {
+      "id": "g1",
+      "department": "Public Holding Co & SEC Filing",
+      "description": "NASDAQ compliance, shareholder meetings, Form 10-K audit & investor relations",
+      "category": "SHAREHOLDER",
+      "amountUsd": 1450000,
+      "isLvaigsEligible": false,
+      "isScmEligible": false
+    },
+    {
+      "id": "g2",
+      "department": "Global ERP & Cloud Platform Ops",
+      "description": "SAP S/4HANA administration, global cybersecurity & IT service desk",
+      "category": "INDIRECT_POOL",
+      "amountUsd": 3200000,
+      "isLvaigsEligible": true,
+      "isScmEligible": true
+    },
+    {
+      "id": "g3",
+      "department": "Global Treasury, Tax & Payroll",
+      "description": "Shared cash pooling ops, indirect tax compliance & global HRIS",
+      "category": "INDIRECT_POOL",
+      "amountUsd": 2100000,
+      "isLvaigsEligible": true,
+      "isScmEligible": true
+    },
+    {
+      "id": "g4",
+      "department": "EMEA VAT & Customs Center",
+      "description": "Dedicated EU customs brokerage & VAT compliance for Netherlands warehouse",
+      "category": "DIRECT",
+      "amountUsd": 850000,
+      "directEntityId": "ent-g-nl",
+      "isLvaigsEligible": true,
+      "isScmEligible": true
+    }
+  ],
+  "entities": [
+    {
+      "id": "ent-g-us",
+      "name": "AetherCart Global Holdings Inc",
+      "countryCode": "US",
+      "isParent": true,
+      "headcount": 420,
+      "revenueUsd": 420000000,
+      "assetsUsd": 280000000,
+      "intercompanyVolumeUsd": 190000000
+    },
+    {
+      "id": "ent-g-nl",
+      "name": "AetherCart Europe BV",
+      "countryCode": "NL",
+      "isParent": false,
+      "headcount": 260,
+      "revenueUsd": 240000000,
+      "assetsUsd": 110000000,
+      "intercompanyVolumeUsd": 175200000
+    },
+    {
+      "id": "ent-g-de",
+      "name": "AetherCart Germany GmbH",
+      "countryCode": "DE",
+      "isParent": false,
+      "headcount": 140,
+      "revenueUsd": 115000000,
+      "assetsUsd": 48000000,
+      "intercompanyVolumeUsd": 82000000
+    },
+    {
+      "id": "ent-g-gb",
+      "name": "AetherCart UK Ltd",
+      "countryCode": "GB",
+      "isParent": false,
+      "headcount": 110,
+      "revenueUsd": 85000000,
+      "assetsUsd": 35000000,
+      "intercompanyVolumeUsd": 61000000
+    },
+    {
+      "id": "ent-g-jp",
+      "name": "AetherCart Japan KK",
+      "countryCode": "JP",
+      "isParent": false,
+      "headcount": 70,
+      "revenueUsd": 60000000,
+      "assetsUsd": 27000000,
+      "intercompanyVolumeUsd": 44000000
+    }
+  ],
+  "mgmtConfig": {
+    "markupRegime": "LVAIGS_5",
+    "customMarkupPct": 5,
+    "allocationKey": "REVENUE",
+    "includeParentInAllocation": true,
+    "erpSystem": "SAP",
+    "periodLabel": "FY 2025"
+  },
+  "compliance": {
+    "groupName": "AetherCart Global Commerce Group",
+    "ultimateParentCountry": "US",
+    "consolidatedRevenueUsd": 920000000,
+    "eurUsdFxRate": 1.08,
+    "hasForeignOwned25PctUsCorp": false,
+    "form5472Count": 0,
+    "hasUsOwnedForeignCfc": true,
+    "form5471Count": 9,
+    "activeJurisdictions": [
+      "US",
+      "NL",
+      "DE",
+      "GB",
+      "FR",
+      "ES",
+      "CA",
+      "AU",
+      "JP",
+      "BR"
+    ]
+  }
+}
